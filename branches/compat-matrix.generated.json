@@ -1,6 +1,6 @@
 {
   "stagingBranch": "staging/platform-canary",
-  "generatedAt": "2026-07-03T23:29:14.430Z",
+  "generatedAt": "2026-12-12T05:56:44.843Z",
   "branches": [
     {
       "name": "ci/registry-update",
